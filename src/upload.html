@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload — Tokito</title>
+  <link rel="stylesheet" href="/assets/common.css">
+  <link rel="stylesheet" href="/assets/upload.css">
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <a class="logo" href="/">Tokito</a>
+      <nav>
+        <a class="nav-button" href="/">Home</a>
+        <a class="nav-button active" href="/upload">Upload</a>
+        <a class="nav-button" href="/history">History</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page active">
+      <div class="section-head">
+        <h2>Upload</h2>
+        <p>Provide audio, PDFs, or both. Past exam questions are optional.</p>
+      </div>
+
+      <form id="upload-form" method="post" action="/upload" enctype="multipart/form-data">
+        <div class="form-group">
+          <span class="field-label">Lecture audio</span>
+          <label class="dropzone" for="audio-input">
+            <p class="dz-primary">Click to select a file</p>
+            <p class="dz-secondary">.mp3 · .wav · .m4a</p>
+          </label>
+          <input id="audio-input" name="audio" type="file" accept=".mp3,.wav,.m4a" class="visually-hidden">
+        </div>
+
+        <div class="form-group">
+          <span class="field-label">Slides &amp; PDFs</span>
+          <label class="dropzone" for="pdf-input">
+            <p class="dz-primary">Click to select files</p>
+            <p class="dz-secondary">Native or scanned PDFs</p>
+          </label>
+          <input id="pdf-input" name="pdf_files" type="file" accept=".pdf" multiple class="visually-hidden">
+        </div>
+
+        <div class="form-group">
+          <span class="field-label">Past exam questions</span>
+          <label class="dropzone" for="questions-input">
+            <p class="dz-primary">Click to select files</p>
+            <p class="dz-secondary">.pdf · .docx · .txt</p>
+          </label>
+          <input id="questions-input" name="question_files" type="file" accept=".pdf,.docx,.txt" multiple class="visually-hidden">
+        </div>
+
+        <button type="submit" class="primary block">Start processing</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

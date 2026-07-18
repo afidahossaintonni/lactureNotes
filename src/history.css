@@ -1,0 +1,69 @@
+
+input[type="search"] {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  padding: 7px 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 6px;
+  outline: none;
+  width: 220px;
+  transition: border-color 100ms ease;
+}
+
+input[type="search"]:focus { border-color: var(--accent); }
+
+.history-item {
+  display: block;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  transition: background 100ms ease;
+}
+
+.history-item:hover {
+  background: var(--surface-2);
+  margin: 0 -12px;
+  padding: 16px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.history-item h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 16px;
+}
+
+.history-item p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  font-size: 11px;
+  font-weight: 500;
+  border-radius: 3px;
+  text-transform: lowercase;
+}
+
+.badge-completed { background: #e6f1ea; color: var(--success); }
+.badge-processing { background: #e8eef5; color: var(--accent); }
+.badge-failed { background: #f6e4e4; color: var(--danger); }
+.badge-pending { background: #f5edd6; color: var(--warn); }
+
+@media (max-width: 720px) {
+  input[type="search"] { width: 100%; }
+}

@@ -1,0 +1,26 @@
+
+.hero { padding: 24px 0 56px; }
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  font-size: 17px;
+  color: var(--text-2);
+  line-height: 1.55;
+  max-width: 540px;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 720px) {
+  .hero { padding: 16px 0 40px; }
+  .hero-title { font-size: 32px; }
+  .hero-subtitle { font-size: 15px; }
+}

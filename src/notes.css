@@ -1,0 +1,110 @@
+
+.paper { padding: 8px 0; }
+
+.paper-head {
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+
+#notes-title {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+#notes-meta { font-size: 13px; color: var(--muted); }
+
+.paper-actions {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  gap: 4px;
+}
+
+.note-section { margin-top: 32px; }
+.note-section:first-child { margin-top: 0; }
+
+.note-section h3 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.note-section p { color: var(--text); line-height: 1.65; }
+
+.note-section ul,
+.note-section ol {
+  padding-left: 22px;
+  margin: 0;
+}
+
+.note-section li {
+  margin-bottom: 6px;
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.example {
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.example h4 {
+  margin: 0;
+  padding: 10px 14px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.example pre {
+  padding: 14px;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--text);
+  background: var(--surface);
+}
+
+#questions-list-view {
+  padding-left: 22px;
+  margin: 0;
+}
+
+#questions-list-view li {
+  margin-bottom: 14px;
+  color: var(--text);
+  line-height: 1.65;
+}
+
+#questions-list-view strong { color: var(--text); font-weight: 600; }
+
+@media print {
+  .paper-actions { display: none !important; }
+}
+
+@media (max-width: 720px) {
+  #notes-title { font-size: 26px; }
+  .paper-actions { position: static; margin-top: 12px; }
+}
